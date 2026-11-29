@@ -8,10 +8,15 @@ Projeto: Controle de Estoque
 Contexto: Sistema de gerenciamento de produtos e movimentações.
 
 Aluno: Rafael Reis Táparo
+
 RA: 250891
+
 Curso: Análise e Desenvolvimento de Sistemas
+
 Disciplina: UX/UI e Testes de Software
+
 Professor: Daniel Ohata
+
 Semestre: 2026.2
 
 # 2. Visão Geral
