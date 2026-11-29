@@ -1,26 +1,19 @@
-Projeto Controle de Estoque — Refatoração Java
+# Projeto Controle de Estoque — Refatoração Java
 
-Este projeto foi desenvolvido como atividade acadêmica para analisar, melhorar e testar um sistema de controle de estoque em Java. Durante o desenvolvimento, foram trabalhados conceitos de leitura e escrita de arquivos, tratamento de erros, refatoração de código, testes, organização e qualidade de software.
+> Este projeto foi desenvolvido como atividade acadêmica para analisar, melhorar e testar um sistema de controle de estoque em Java. Durante o desenvolvimento, foram trabalhados conceitos de leitura e escrita de arquivos, tratamento de erros, refatoração de código, testes, organização e qualidade de software.
 
-1. Identificação do Projeto
+#1. Identificação do Projeto
 
 Projeto: Controle de Estoque
-
 Contexto: Sistema de gerenciamento de produtos e movimentações.
-
 Aluno: Rafael Reis Táparo
-
 RA: 250891
-
 Curso: Análise e Desenvolvimento de Sistemas
-
 Disciplina: UX/UI e Testes de Software
-
 Professor: Daniel Ohata
-
 Semestre: 2026.2
 
-2. Visão Geral
+# 2. Visão Geral
 
 O projeto Controle de Estoque foi desenvolvido em Java com o objetivo de consultar a quantidade de produtos e registrar saídas de mercadorias.
 
@@ -28,7 +21,7 @@ A aplicação utiliza arquivos externos para armazenar as informações. O arqui
 
 O projeto também tem como finalidade demonstrar a aplicação de técnicas de refatoração, organização do código, tratamento de exceções e realização de testes para verificar o funcionamento do sistema.
 
-3. Problema
+# 3. Problema
 
 O código inicial do sistema apresentava oportunidades de melhoria relacionadas à organização, legibilidade e manutenção, dificultando a compreensão de algumas partes do programa.
 
@@ -36,13 +29,13 @@ Também foi identificada a necessidade de melhorar a validação das informaçõ
 
 Por isso, foi realizada uma refatoração com o objetivo de tornar o código mais organizado, legível e fácil de compreender e testar.
 
-4. Objetivo
+# 4. Objetivo
 
-4.1 Objetivo Geral
+# 4.1 Objetivo Geral
 
 Melhorar a estrutura de um sistema de controle de estoque desenvolvido em Java, aplicando técnicas de refatoração e testes para aumentar a qualidade e facilitar a manutenção do código.
 
-4.2 Objetivos Técnicos
+# 4.2 Objetivos Técnicos
 
 Aplicar técnicas de refatoração para melhorar a organização do código.
 
@@ -62,7 +55,7 @@ Comparar o comportamento do código original e refatorado.
 
 Identificar possíveis problemas e melhorias no sistema.
 
-5. Escopo Funcional
+# 5. Escopo Funcional
 
 ID
 
@@ -128,7 +121,7 @@ Retorna o código do último produto movimentado na execução.
 
 Concluído
 
-6. Requisitos Não Funcionais
+# 6. Requisitos Não Funcionais
 
 ID
 
@@ -186,7 +179,7 @@ Separar as classes em pacotes específicos.
 
 Concluído
 
-7. Tecnologias Utilizadas
+# 7. Tecnologias Utilizadas
 
 Tecnologia
 
@@ -220,7 +213,7 @@ Markdown
 
 Linguagem utilizada para estruturar o README.md.
 
-8. Estrutura do Projeto
+# 8. Estrutura do Projeto
 
 projeto_estoque/
 │
@@ -265,7 +258,7 @@ evidencias/: contém imagens e registros das etapas do projeto.
 
 README.md: apresenta as informações gerais, objetivos, funcionalidades e resultados do projeto.
 
-9. Funcionalidades Implementadas
+# 9. Funcionalidades Implementadas
 
 Consulta de estoque
 
@@ -307,7 +300,7 @@ IOException: problemas durante a manipulação dos arquivos.
 
 NumberFormatException: quantidade armazenada em formato numérico inválido.
 
-10. Testes do Sistema
+# 10. Testes do Sistema
 
 Foi desenvolvida uma classe de teste chamada TesteEstoqueArquivo.java, utilizando o método main() e comparações entre os resultados esperados e obtidos.
 
@@ -351,7 +344,7 @@ Consultar última movimentação
 
 Os resultados são apresentados no console com as mensagens APROVADO ou REPROVADO, facilitando a identificação de possíveis problemas.
 
-11. Conclusão
+# 11. Conclusão
 
 O desenvolvimento do projeto Controle de Estoque permitiu aplicar conhecimentos de programação Java e boas práticas de desenvolvimento de software.
 
@@ -360,13 +353,3 @@ Durante a atividade, foram realizadas melhorias no código por meio da refatora�
 Também foram desenvolvidos testes para verificar o funcionamento das principais operações do sistema, permitindo identificar se os resultados obtidos estavam de acordo com os resultados esperados.
 
 Com isso, foi possível compreender a importância da refatoração e dos testes para melhorar a qualidade, a organização e a manutenção de um software.
-
-12. Autor
-
-Nome: Rafael Reis Táparo
-
-RA: 250891
-
-Curso: Análise e Desenvolvimento de Sistemas
-
-Instituição: Centro Universitário Facens
