@@ -56,8 +56,6 @@ Identificar possíveis problemas e melhorias no sistema.
 
 # 5. Escopo Funcional
 
-## 5. Escopo Funcional
-
 | ID   | Funcionalidade                  | Descrição                                                        | Status |
 |------|---------------------------------|------------------------------------------------------------------|--------|
 | RF01 | Consultar estoque               | Consulta a quantidade de um produto pelo seu código.            | Implementado |
@@ -71,61 +69,14 @@ Identificar possíveis problemas e melhorias no sistema.
 
 # 6. Requisitos Não Funcionais
 
-ID
-
-Requisito
-
-Descrição
-
-Status
-
-RNF01
-
-Legibilidade
-
-Código organizado e fácil de compreender.
-
-Concluído
-
-RNF02
-
-Manutenibilidade
-
-Facilitar futuras alterações no código.
-
-Concluído
-
-RNF03
-
-Confiabilidade
-
-Validar as informações antes de registrar uma saída.
-
-Concluído
-
-RNF04
-
-Tratamento de erros
-
-Tratar possíveis falhas durante a manipulação dos arquivos.
-
-Concluído
-
-RNF05
-
-Testabilidade
-
-Permitir a execução de testes para verificar os métodos.
-
-Concluído
-
-RNF06
-
-Organização
-
-Separar as classes em pacotes específicos.
-
-Concluído
+| ID   | Requisito                  | Descrição                                                        | Status |
+|------|----------------------------|------------------------------------------------------------------|--------|
+| RNF01 | Linguagem de programação  | O sistema deve ser desenvolvido utilizando a linguagem Java.     | Atendido |
+| RNF02 | Organização do código      | O código deve ser organizado em classes e métodos.                | Atendido |
+| RNF03 | Tratamento de erros        | O sistema deve tratar erros durante a leitura e escrita dos arquivos. | Atendido |
+| RNF04 | Armazenamento de dados     | Os dados devem ser armazenados em arquivos de texto, como CSV e TXT. | Atendido |
+| RNF05 | Legibilidade               | O código deve possuir nomes claros e organização que facilite sua compreensão. | Atendido |
+| RNF06 | Manutenção                 | O código deve permitir futuras alterações e melhorias.           | Atendido |
 
 # 7. Tecnologias Utilizadas
 
