@@ -56,69 +56,15 @@ Identificar possíveis problemas e melhorias no sistema.
 
 # 5. Escopo Funcional
 
-ID
-
-Funcionalidade
-
-Descrição
-
-Status
-
-RF01
-
-Consultar estoque
-
-Consulta a quantidade de um produto pelo código.
-
-Concluído
-
-RF02
-
-Registrar saída
-
-Registra a saída de produtos no arquivo de movimentações.
-
-Concluído
-
-RF03
-
-Validar quantidade
-
-Impede o registro de quantidades iguais ou menores que zero.
-
-Concluído
-
-RF04
-
-Validar estoque disponível
-
-Impede saídas maiores que a quantidade disponível.
-
-Concluído
-
-RF05
-
-Consultar produto inexistente
-
-Retorna zero quando o produto não é encontrado.
-
-Concluído
-
-RF06
-
-Registrar movimentações
-
-Armazena o código e a quantidade retirada.
-
-Concluído
-
-RF07
-
-Consultar última movimentação
-
-Retorna o código do último produto movimentado na execução.
-
-Concluído
+ID	Funcionalidade	Descrição	Status
+RF01	Consultar estoque	Consulta a quantidade de um produto pelo seu código.	✅
+RF02	Localizar produto	Procura o produto no arquivo estoque.csv.	✅
+RF03	Registrar saída	Registra a retirada de produtos no arquivo movimentacoes.txt.	✅
+RF04	Validar quantidade	Impede saídas com quantidade igual ou menor que zero.	✅
+RF05	Validar disponibilidade	Impede registrar uma saída maior que a quantidade disponível.	✅
+RF06	Validar código	Impede o registro de saídas com código nulo ou vazio.	✅
+RF07	Consultar última movimentação	Retorna o código do último produto movimentado.	✅
+RF08	Tratar erros	Trata erros durante a leitura e escrita dos arquivos.	✅
 
 # 6. Requisitos Não Funcionais
 
