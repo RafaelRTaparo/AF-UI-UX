@@ -39,7 +39,7 @@ Por isso, foi realizada uma refatoração com o objetivo de tornar o código mai
 
 # 4.1 Objetivo Geral
 
-Melhorar a estrutura de um sistema de controle de estoque desenvolvido em Java, aplicando técnicas de refatoração e testes para aumentar a qualidade e facilitar a manutenção do código.
+Refatorar o sistema de controle de estoque desenvolvido em Java, melhorando a organização do código, corrigindo possíveis problemas e realizando testes para garantir seu funcionamento e facilitar futuras manutenções.
 
 # 4.2 Objetivos Técnicos
 
