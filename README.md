@@ -4,7 +4,9 @@
 # 1. Identificação do Projeto
 
 Projeto: Controle de Estoque
+
 Contexto: Sistema de gerenciamento de produtos e movimentações.
+
 Aluno: Rafael Reis Táparo
 RA: 250891
 Curso: Análise e Desenvolvimento de Sistemas
