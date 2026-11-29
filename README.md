@@ -56,15 +56,18 @@ Identificar possíveis problemas e melhorias no sistema.
 
 # 5. Escopo Funcional
 
-ID	Funcionalidade	Descrição	Status
-RF01	Consultar estoque	Consulta a quantidade de um produto pelo seu código.	✅
-RF02	Localizar produto	Procura o produto no arquivo estoque.csv.	✅
-RF03	Registrar saída	Registra a retirada de produtos no arquivo movimentacoes.txt.	✅
-RF04	Validar quantidade	Impede saídas com quantidade igual ou menor que zero.	✅
-RF05	Validar disponibilidade	Impede registrar uma saída maior que a quantidade disponível.	✅
-RF06	Validar código	Impede o registro de saídas com código nulo ou vazio.	✅
-RF07	Consultar última movimentação	Retorna o código do último produto movimentado.	✅
-RF08	Tratar erros	Trata erros durante a leitura e escrita dos arquivos.	✅
+## 5. Escopo Funcional
+
+| ID   | Funcionalidade                  | Descrição                                                        | Status |
+|------|---------------------------------|------------------------------------------------------------------|--------|
+| RF01 | Consultar estoque               | Consulta a quantidade de um produto pelo seu código.            | Implementado |
+| RF02 | Localizar produto               | Procura o produto no arquivo `estoque.csv`.                      | Implementado |
+| RF03 | Registrar saída                 | Registra a retirada de produtos no arquivo `movimentacoes.txt`.  | Implementado |
+| RF04 | Validar quantidade              | Impede saídas com quantidade igual ou menor que zero.            | Implementado |
+| RF05 | Validar disponibilidade         | Impede saídas maiores que a quantidade disponível.              | Implementado |
+| RF06 | Validar código                  | Impede registros com código nulo ou vazio.                       | Implementado |
+| RF07 | Consultar última movimentação   | Retorna o código do último produto movimentado.                   | Implementado |
+| RF08 | Tratar erros                    | Trata erros durante a leitura e escrita dos arquivos.            | Implementado |
 
 # 6. Requisitos Não Funcionais
 
