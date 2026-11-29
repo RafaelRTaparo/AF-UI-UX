@@ -87,41 +87,19 @@ Identificar possíveis problemas e melhorias no sistema.
 
 # 7. Tecnologias Utilizadas
 
-Tecnologia
-
-Descrição
-
-Visual Studio Code
-
-Ambiente utilizado para editar e executar o código Java.
-
-Java
-
-Linguagem utilizada para desenvolver o sistema.
-
-Git
-
-Ferramenta utilizada para controlar as versões do projeto.
-
-GitHub
-
-Plataforma utilizada para armazenar o repositório remoto.
-
-Arquivo CSV
-
-Utilizado para armazenar os dados dos produtos e suas quantidades.
-
-Arquivo TXT
-
-Utilizado para registrar as movimentações do estoque.
-
-Markdown
-
-Linguagem utilizada para estruturar o README.md.
+| Tecnologia | Descrição |
+|---|---|
+| Visual Studio Code | Ambiente utilizado para editar e executar o código Java. |
+| Java | Linguagem utilizada para desenvolver o sistema. |
+| Git | Ferramenta utilizada para controlar as versões do projeto. |
+| GitHub | Plataforma utilizada para armazenar o repositório remoto. |
+| Arquivo CSV | Utilizado para armazenar os dados dos produtos e suas quantidades. |
+| Arquivo TXT | Utilizado para registrar as movimentações do estoque. |
+| Markdown | Linguagem utilizada para estruturar o arquivo README.md. |
 
 # 8. Estrutura do Projeto
 
-projeto_estoque/
+atividade-caixa-branca/
 │
 ├── src/
 │   ├── original/
@@ -133,12 +111,10 @@ projeto_estoque/
 │   └── testes/
 │       └── TesteEstoqueArquivo.java
 │
-├── estoque.csv
-├── movimentacoes.txt
 ├── evidencias/
-│   ├── testes/
-│   ├── refatoracao/
-│   └── analise/
+│   ├── teste original/
+│   ├── teste revisado/
+│  
 │
 └── README.md
 
@@ -155,10 +131,6 @@ testes/: contém a classe utilizada para executar os testes.
 EstoqueArquivo.java: possui os métodos responsáveis pela consulta e registro de saídas.
 
 TesteEstoqueArquivo.java: executa os testes e compara os resultados esperados com os obtidos.
-
-estoque.csv: armazena os códigos dos produtos e suas quantidades.
-
-movimentacoes.txt: armazena os registros das saídas realizadas.
 
 evidencias/: contém imagens e registros das etapas do projeto.
 
