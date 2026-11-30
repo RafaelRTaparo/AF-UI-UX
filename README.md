@@ -142,33 +142,35 @@ Consulta de estoque
 
 Realiza a leitura do arquivo estoque.csv para localizar um produto pelo código e retornar sua quantidade disponível.
 
-Exemplo:
+# Exemplo:
 
 001;50
+
 002;30
+
 003;100
 
 Ao consultar o produto 001, o sistema retorna a quantidade 50.
 
-Registro de saída
+# Registro de saída
 
 Permite registrar a retirada de produtos, informando o código e a quantidade desejada.
 
-Exemplo:
+# Exemplo:
 
 001;10
 
 Esse registro indica a saída de 10 unidades do produto 001.
 
-Validação de quantidade
+# Validação de quantidade
 
 O sistema verifica se a quantidade informada é válida. Não permite registrar saídas com quantidades iguais ou menores que zero.
 
-Validação de estoque disponível
+# Validação de estoque disponível
 
 Antes de registrar uma saída, o sistema consulta a quantidade disponível e verifica se existe estoque suficiente.
 
-Tratamento de erros
+# Tratamento de erros
 
 O sistema utiliza tratamento de exceções para lidar com possíveis problemas durante a leitura e escrita dos arquivos.
 
@@ -180,49 +182,69 @@ NumberFormatException: quantidade armazenada em formato numérico inválido.
 
 # 10. Testes do Sistema
 
-Foi desenvolvida uma classe de teste chamada TesteEstoqueArquivo.java, utilizando o método main() e comparações entre os resultados esperados e obtidos.
+Foi desenvolvida uma classe de teste chamada TesteEstoqueArquivo.java, que realiza comparações entre os resultados esperados e obtidos.
 
 Os testes foram realizados para verificar as principais funcionalidades do sistema.
 
-Teste
-
-Descrição
-
-Resultado esperado
-
-Teste 1
-
-Consultar produto existente
-
-50
-
-Teste 2
-
-Registrar saída válida
-
-true
-
-Teste 3
-
-Registrar saída maior que o estoque
-
-false
-
-Teste 4
-
-Consultar produto inexistente
-
-0
-
-Teste 5
-
-Consultar última movimentação
-
-001
+| Teste | Descrição | Resultado Esperado |
+|---|---|---|
+| Teste 1 | Consultar produto existente | `50` |
+| Teste 2 | Registrar saída válida | `true` |
+| Teste 3 | Registrar saída maior que o estoque | `false` |
+| Teste 4 | Consultar produto inexistente | `0` |
+| Teste 5 | Consultar última movimentação | `001` |
 
 Os resultados são apresentados no console com as mensagens APROVADO ou REPROVADO, facilitando a identificação de possíveis problemas.
 
-# 11. Conclusão
+# 11. Instruções de Execução
+
+Para executar o projeto, é necessário possuir o Java JDK instalado e configurado no computador, além de um editor de código, como o Visual Studio Code.
+
+# Estrutura do Projeto
+
+O projeto está organizado em três pacotes principais:
+
+original: contém a versão original da classe EstoqueArquivo.
+
+revisado: contém a versão refatorada da classe EstoqueArquivo.
+
+testes: contém a classe TesteEstoqueArquivo, responsável pela execução dos testes.
+
+# Como Executar
+
+Abra a pasta do projeto no Visual Studio Code.
+
+Abra o terminal integrado.
+
+Verifique se o Java está instalado utilizando o comando:
+
+java -version
+
+Na pasta principal do projeto, compile os arquivos Java:
+
+javac -d bin src/original/EstoqueArquivo.java src/revisado/EstoqueArquivo.java src/testes/TesteEstoqueArquivo.java
+
+Execute a classe de testes:
+
+java -cp bin testes.TesteEstoqueArquivo
+
+# Execução dos Testes
+
+Ao executar a classe TesteEstoqueArquivo, o programa prepara automaticamente o arquivo estoque.csv com dados de exemplo e realiza cinco testes para verificar:
+
+Consulta de produto existente;
+
+Registro de saída válida;
+
+Tentativa de saída maior que o estoque disponível;
+
+Consulta de produto inexistente;
+
+Consulta da última movimentação registrada.
+
+Os resultados são apresentados no terminal, indicando se cada teste foi aprovado ou reprovado.
+
+# 12. Conclusão
 
 O desenvolvimento do projeto Controle de Estoque permitiu aplicar conhecimentos de programação Java e boas práticas de desenvolvimento de software.
 
@@ -231,3 +253,20 @@ Durante a atividade, foram realizadas melhorias no código por meio da refatora�
 Também foram desenvolvidos testes para verificar o funcionamento das principais operações do sistema, permitindo identificar se os resultados obtidos estavam de acordo com os resultados esperados.
 
 Com isso, foi possível compreender a importância da refatoração e dos testes para melhorar a qualidade, a organização e a manutenção de um software.
+
+# Referências
+- Códigos-fonte original e refatorado desenvolvidos durante a atividade.
+- Material didático disponibilizado pelo professor na disciplina.
+- Draw.io. Ferramenta utilizada para elaboração dos diagramas de fluxo de controle: https://www.drawio.com/
+
+# Uso de Inteligência Artificial 
+
+A Inteligência Artificial foi utilizada como ferramenta de apoio durante o desenvolvimento do projeto, principalmente para auxiliar na compreensão do código Java original e na realização da refatoração da classe EstoqueArquivo.
+
+A IA foi utilizada para:
+- Análise do código: ajudar a identificar possíveis erros, problemas de organização e pontos que poderiam ser melhorados.
+- Refatoração: auxiliar na melhoria da estrutura do código, incluindo o tratamento de exceções, validações e fechamento adequado dos arquivos.
+- Documentação: ajudar na elaboração e organização do arquivo README.md, explicando as funcionalidades e os objetivos do projeto.
+- Testes: auxiliar na elaboração de cenários de teste para verificar o funcionamento dos métodos.
+- Diagramas: apoiar a compreensão do fluxo de execução dos métodos para a criação dos diagramas no Draw.io.
+A utilização da IA teve como objetivo facilitar o desenvolvimento, esclarecer dúvidas e apoiar o aprendizado dos conceitos trabalhados na atividade. Todo o conteúdo gerado foi analisado e adaptado conforme as necessidades do projeto, servindo como apoio, e não como substituição do aprendizado e da participação do aluno.
