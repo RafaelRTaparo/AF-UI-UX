@@ -164,19 +164,14 @@ O primeiro grafo representa o funcionamento dos métodos antes da refatoração,
 
 **Inserir imagem do grafo original:**
 
-```text
-diagramas/grafo-original.png
-```
+<img width="1108" height="575" alt="image" src="https://github.com/user-attachments/assets/142c0a8f-ca46-4f41-9cba-cecfb534fe5c" />
+
 
 ## 4.2 Grafo do Código Refatorado
 
 O segundo grafo apresenta o fluxo após as melhorias, incluindo as validações de entrada, o tratamento de exceções e o fechamento automático dos arquivos.
 
-**Inserir imagem do grafo refatorado:**
-
-```text
-diagramas/grafo-refatorado.png
-```
+<img width="1107" height="436" alt="Grafo Revisado" src="https://github.com/user-attachments/assets/af72e5f0-be7a-4315-90be-55cbb3e84529" />
 
 ## 4.3 Convenções Utilizadas
 
