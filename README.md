@@ -58,6 +58,8 @@ O projeto está organizado da seguinte maneira:
 ```text
 atividade-caixa-branca/
 │
+├── evidencias/
+│
 ├── original/
 │   └── EstoqueArquivo.java
 │
@@ -67,18 +69,32 @@ atividade-caixa-branca/
 ├── testes/
 │   └── TesteEstoqueArquivo.java
 │
-├── evidencias/
-│   ├── teste original/
-│   └── teste revisado/
-│
+├── Grafo Original.PNG
+├── Grafo Revisado.PNG
+├── Grafos.drawio
+├── PLANO_DE_TESTE.xlsx
 └── README.md
 ```
 
-- `original/`: contém a versão inicial do código.
-- `revisado/`: contém a versão refatorada do sistema.
-- `testes/`: contém a classe utilizada para executar os testes.
-- `evidencias/`: armazena imagens e registros das etapas do projeto.
-- `README.md`: apresenta a documentação do projeto.
+O projeto está organizado da seguinte maneira:
+
+original/: contém a versão inicial do código.
+
+revisado/: contém a versão refatorada do sistema.
+
+testes/: contém a classe responsável pela execução dos testes.
+
+evidencias/: armazena imagens e registros das etapas do projeto.
+
+Grafo Original.PNG: imagem do grafo de fluxo de controle do código original.
+
+Grafo Revisado.PNG: imagem do grafo de fluxo de controle do código revisado.
+
+Grafos.drawio: arquivo editável contendo os diagramas desenvolvidos no Draw.io.
+
+PLANO_DE_TESTE.xlsx: planilha utilizada para registrar as análises e os testes realizados.
+
+README.md: documentação do projeto.
 
 ## 2.2 Como Executar
 
@@ -162,10 +178,7 @@ Os dois grafos apresentam os principais caminhos de execução dos métodos:
 
 O primeiro grafo representa o funcionamento dos métodos antes da refatoração, incluindo as condições de busca de produtos, registro de saídas e retorno da última movimentação.
 
-**Inserir imagem do grafo original:**
-
 <img width="1108" height="575" alt="image" src="https://github.com/user-attachments/assets/142c0a8f-ca46-4f41-9cba-cecfb534fe5c" />
-
 
 ## 4.2 Grafo do Código Refatorado
 
