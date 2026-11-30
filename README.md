@@ -101,20 +101,18 @@ Identificar possíveis problemas e melhorias no sistema.
 
 atividade-caixa-branca/
 │
-├── src/
-│   ├── original/
-│   │   └── EstoqueArquivo.java
-│   │
-│   ├── revisado/
-│   │   └── EstoqueArquivo.java
-│   │
-│   └── testes/
-│       └── TesteEstoqueArquivo.java
+├── original/
+│   └── EstoqueArquivo.java
+│
+├── revisado/
+│   └── EstoqueArquivo.java
+│
+├── testes/
+│   └── TesteEstoqueArquivo.java
 │
 ├── evidencias/
 │   ├── teste original/
-│   ├── teste revisado/
-│  
+│   └── teste revisado/
 │
 └── README.md
 
