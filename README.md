@@ -84,7 +84,7 @@ revisado/: contém a versão refatorada do sistema.
 
 testes/: contém a classe responsável pela execução dos testes.
 
-evidencias/: armazena imagens e registros das etapas do projeto.
+evidencias/: armazena imagens do projeto.
 
 Grafo Original.PNG: imagem do grafo de fluxo de controle do código original.
 
