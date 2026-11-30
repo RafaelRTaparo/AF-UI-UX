@@ -1,4 +1,4 @@
-# Projeto Controle de Estoque — Refatoração Java
+# Projeto Controle de Estoque
 > Este projeto foi desenvolvido como atividade acadêmica para analisar, melhorar e testar um sistema de controle de estoque em Java. Durante o desenvolvimento, foram trabalhados conceitos de leitura e escrita de arquivos, tratamento de erros, refatoração de código, testes, organização e qualidade de software.
 
 # 1. Identificação do Projeto
